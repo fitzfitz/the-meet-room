@@ -1,0 +1,15 @@
+import { IsString, IsNotEmpty } from 'class-validator';
+
+export class JoinRoomDto {
+  @IsString()
+  @IsNotEmpty()
+  roomId: string;
+
+  @IsString()
+  @IsNotEmpty()
+  userId: string;
+
+  @IsString()
+  @IsNotEmpty()
+  username: string;
+}
